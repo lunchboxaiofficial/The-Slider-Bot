@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider Bot - Autonomous Serving Robot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="container">
+        <div id="info">
+            <h1>🤖 Slider Bot</h1>
+            <p class="subtitle">Advanced Autonomous Serving Robot</p>
+            <div id="controls">
+                <button id="startBtn">Start Simulation</button>
+                <button id="addDelivery">Add Delivery Task</button>
+                <button id="addClearing">Add Clearing Task</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+            <div id="status">
+                <h3>Status</h3>
+                <p>Robot: <span id="robotStatus">Idle</span></p>
+                <p>Tasks in Queue: <span id="taskCount">0</span></p>
+                <p>Plates on Tray: <span id="plateCount">0</span></p>
+            </div>
+            <div id="features">
+                <h3>Key Features</h3>
+                <ul>
+                    <li>✓ Gyroscopic Stabilization</li>
+                    <li>✓ Sliding Delivery</li>
+                    <li>✓ Obstacle Avoidance</li>
+                    <li>✓ Task Queue</li>
+                </ul>
+            </div>
+        </div>
+        <div id="canvas-container"></div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
+

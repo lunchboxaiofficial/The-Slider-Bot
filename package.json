@@ -1,0 +1,24 @@
+{
+  "name": "slider-bot",
+  "version": "1.0.0",
+  "description": "Advanced Autonomous Serving Robot with Gyroscopic Stabilization",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080",
+    "dev": "npx http-server -p 8080 -o"
+  },
+  "keywords": [
+    "robot",
+    "serving",
+    "autonomous",
+    "restaurant",
+    "gyroscope",
+    "slider"
+  ],
+  "author": "Omar",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}
+
